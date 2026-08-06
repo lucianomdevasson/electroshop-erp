@@ -1,92 +1,115 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ElectroShop ERP</title>
+@extends('layouts.public')
 
-    <style>
+@section('title', 'Inicio')
 
-        body{
-            font-family: Arial, Helvetica, sans-serif;
-            background:#f5f5f5;
-            margin:0;
-            padding:0;
-            text-align:center;
-        }
+@section('content')
 
-        .hero{
+<section class="max-w-7xl mx-auto px-6 py-24">
 
-            margin-top:120px;
+    <div class="grid lg:grid-cols-2 gap-16 items-center">
 
-        }
+        <div>
 
-        h1{
+            <h1 class="text-6xl font-black leading-tight">
 
-            font-size:48px;
-            color:#0057B8;
+                Materiales eléctricos para profesionales.
 
-        }
+            </h1>
 
-        h2{
+            <p class="mt-8 text-xl text-slate-600">
 
-            color:#555;
+                Catálogo online con miles de productos, stock en tiempo real
+                y gestión completa para tu negocio.
 
-        }
+            </p>
 
-        .boton{
+            <div class="mt-10 flex gap-4">
 
-            display:inline-block;
-            margin:10px;
-            padding:15px 30px;
-            background:#0057B8;
-            color:white;
-            text-decoration:none;
-            border-radius:8px;
+			<a href="#"
+			   class="btn-primary">
 
-        }
+				Ver catálogo
 
-        .boton:hover{
+		</a>
 
-            background:#004090;
+		<a href="{{ route('login') }}"
+		   class="btn-secondary">
 
-        }
+			Ingresar
 
-    </style>
+		</a>
 
-</head>
+            </div>
 
-<body>
+        </div>
 
-<div class="hero">
+       <div class="card p-12 flex items-center justify-center">
 
-<h1>⚡ ElectroShop ERP</h1>
+    <div class="text-center">
 
-<h2>Sistema Integral para Casas de Electricidad</h2>
+        <div class="text-7xl">
 
-<p>
+            ⚡
 
-Proyecto desarrollado con Laravel.
+        </div>
 
-</p>
+        <h3 class="text-3xl font-bold mt-6">
 
-<a class="boton" href="{{ route('login') }}">
+            ElectroShop ERP
 
-Ingresar
+        </h3>
 
-</a>
+        <p class="text-slate-500 mt-3">
 
-@if (Route::has('register'))
+            Sistema profesional para venta de materiales eléctricos.
 
-<a class="boton" href="{{ route('register') }}">
+        </p>
 
-Registrarse
-
-</a>
-
-@endif
+    </div>
 
 </div>
 
-</body>
-</html>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="max-w-7xl mx-auto px-6 py-20">
+
+    <h2 class="text-4xl font-bold text-center mb-14">
+
+        ¿Por qué elegir ElectroShop?
+
+    </h2>
+
+    <div class="grid md:grid-cols-3 gap-8">
+
+        <x-feature-card
+            icon="⚡"
+            title="Miles de Productos">
+
+            Encontrá cables, térmicas, iluminación y todo lo necesario para tu instalación.
+
+        </x-feature-card>
+
+        <x-feature-card
+            icon="📦"
+            title="Stock en Tiempo Real">
+
+            Conocé la disponibilidad de cada producto antes de comprar.
+
+        </x-feature-card>
+
+        <x-feature-card
+            icon="🚚"
+            title="Entrega Rápida">
+
+            Preparado para envíos a todo el país y retiro en sucursal.
+
+        </x-feature-card>
+
+    </div>
+
+</section>
+@endsection
